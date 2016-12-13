@@ -13,6 +13,7 @@ This page contains information about the observing and processing of AARTFAAC LB
 * Desired Subbands : [242, 258, 273, 292, 306, 324, 340, 355, 370, 387, 402, 417, 432, 449, 467, 482];
 * Subbands recorded: [242, 258, 273, 292, 306, 324, 340, 355]; // The remaining were lost due to a faulty correlator
 * List of primary data output files: (located on the nextreme machine)
+    
     fnames =
 {'/data0/05Nov16_EoR/242-16b-20161105004353.vis',
      '/data0/05Nov16_EoR/258-16b-20161105004353.vis',
