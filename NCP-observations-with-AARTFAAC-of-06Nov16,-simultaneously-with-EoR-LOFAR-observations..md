@@ -10,11 +10,11 @@ This page contains information about the observing and processing of AARTFAAC LB
 * Observation timestamp: 20161105T004353 UTC to 20161106T050430 UTC
 * 1sec/3kHz resolution.
 * LBA_OUTER, 16b-mode, XX and YY pols recorded to disk. 16 subbands were initiated, only 8 subbands recorded successfully.
-* Subbands initiated:[242, 258, 273, 292, 306, 324, 340, 355];
-* Subbands recorded: [242, 258, 273, 292, 306, 324, 340, 355];
+* Desired Subbands : [242, 258, 273, 292, 306, 324, 340, 355, 370, 387, 402, 417, 432, 449, 467, 482];
+* Subbands recorded: [242, 258, 273, 292, 306, 324, 340, 355]; // The remaining were lost due to a faulty correlator
 * List of primary data output files: (located on the nextreme machine)
     fnames =
-    {'/data0/05Nov16_EoR/242-16b-20161105004353.vis',
+{'/data0/05Nov16_EoR/242-16b-20161105004353.vis',
      '/data0/05Nov16_EoR/258-16b-20161105004353.vis',
      '/data0/05Nov16_EoR/273-16b-20161105004353.vis',
      '/data0/05Nov16_EoR/292-16b-20161105004353.vis',
@@ -36,8 +36,8 @@ TODO: Add git version
 ## Gridded visibilities recording format
 The generated calibrated and gridded visibilities are stored as binary records with the following fields (similar to the record structure of the c++ pipeline outputs):
     uint64 MAGIC = 0x4141525446414143
-    double start_time; // Time of start of this record
-    double end_time;   // End time of record
+double start_time; // Time of start of this record
+double end_time;   // End time of record
     uint32 subband;    // subband number, rounded
     uint32 num_dipoles;
     uint32 polarization;
