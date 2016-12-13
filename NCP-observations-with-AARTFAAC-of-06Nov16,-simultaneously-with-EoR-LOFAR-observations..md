@@ -15,7 +15,7 @@ This page contains information about the observing and processing of AARTFAAC LB
 * List of primary data output files: (located on the nextreme machine)
     
     fnames =
-{'/data0/05Nov16_EoR/242-16b-20161105004353.vis',
+    {'/data0/05Nov16_EoR/242-16b-20161105004353.vis',
      '/data0/05Nov16_EoR/258-16b-20161105004353.vis',
      '/data0/05Nov16_EoR/273-16b-20161105004353.vis',
      '/data0/05Nov16_EoR/292-16b-20161105004353.vis',
@@ -23,6 +23,7 @@ This page contains information about the observing and processing of AARTFAAC LB
      '/data2/05Nov16_EoR/324-16b-20161105004351.vis',
      '/data2/05Nov16_EoR/340-16b-20161105004351.vis',
      '/data2/05Nov16_EoR/355-16b-20161105004351.vis'};
+
 * Primary dataset size: 606GB/subband = 4.8TB
 
 ## Post recording processing
